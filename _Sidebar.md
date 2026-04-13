@@ -11,3 +11,8 @@
 
 - 动态规划
   - <a href="./01背包问题" style="color:inherit;text-decoration:none;">01背包问题</a>
+<a href="./页面名" style="color:#24292e !important; text-decoration:none !important;"
+   onmouseover="this.style.color='#0969da'";
+   onmouseout="this.style.color='#24292e';">
+  显示文字
+</a>
