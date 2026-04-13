@@ -1,7 +1,7 @@
 # 算法目录
 
 - 排序算法
-  - <a href="./广度优先搜索BFS" style="color:inherit;text-decoration:none;">冒泡排序</a>
+   - <a href="./广度优先搜索BFS" style="color:inherit;text-decoration:none;">冒泡排序</a>
   - <a href="./快速排序" style="color:inherit;text-decoration:none;">快速排序</a>
   - <a href="./归并排序" style="color:inherit;text-decoration:none;">归并排序</a>
 
